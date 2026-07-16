@@ -4,7 +4,9 @@
 
 ## Tải về
 
-➡️ Vào [**Releases**](../../releases/latest) tải file `Agent-UA-Lite-1.0.0.dmg`.
+**Bản mới nhất: 1.0.1** — thêm TestFlight, Users & Access, Devices.
+
+➡️ Vào [**Releases**](../../releases/latest) tải file `.dmg` mới nhất.
 
 Ứng dụng đã được **ký Developer ID + notarize bởi Apple** nên chạy trực tiếp trên máy Mac (Apple Silicon), không bị Gatekeeper chặn.
 
